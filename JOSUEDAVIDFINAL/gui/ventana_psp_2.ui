@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>563</width>
+    <height>116</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Configuración del fondo principal */
+QWidget#Form {
+    background-color: #1a1b26; /* Fondo azul noche oscuro */
+    font-family: &quot;Segoe UI&quot;, sans-serif;
+}
+
+/* Etiquetas (Valor X, dof, Probabilidad...) */
+QLabel {
+    color: #a9b1d6; /* Azul grisáceo suave */
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Título de Resultados */
+QLabel#labelResultados {
+    color: #7aa2f7;
+    font-size: 15px;
+    font-weight: bold;
+    border-bottom: 1px solid #414868;
+    padding-bottom: 5px;
+    margin-top: 10px;
+}
+
+/* Campos de entrada de datos */
+QLineEdit {
+    background-color: #24283b;
+    color: #c0caf5;
+    border: 2px solid #414868;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 2px solid #7aa2f7;
+    background-color: #2f354a;
+}
+
+/* Botón CALCULAR - El más importante */
+QPushButton#btnCalcular {
+    background-color: #7aa2f7;
+    color: #1a1b26;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+QPushButton#btnCalcular:hover {
+    background-color: #89ddff;
+}
+
+/* Botones de Casos (1, 2, 3, 4) */
+QPushButton[objectName^=&quot;btnCaso&quot;] {
+    background-color: #414868;
+    color: #c0caf5;
+    border-radius: 5px;
+    border: 1px solid #565f89;
+    padding: 6px;
+}
+
+QPushButton[objectName^=&quot;btnCaso&quot;]:hover {
+    background-color: #565f89;
+    border: 1px solid #7aa2f7;
+}
+
+/* Label donde se muestra la Probabilidad calculada */
+QLabel#labelPResultado {
+    background-color: #16161e;
+    color: #73daca; /* Color verde esmeralda para el resultado final */
+    border: 2px solid #2ac3de;
+    border-radius: 6px;
+    padding: 10px;
+    font-family: &quot;Consolas&quot;, monospace;
+    font-size: 16px;
+    font-weight: bold;
+    min-width: 100px;
+}
+
+/* Botón SALIR */
+QPushButton#btnSalir {
+    background-color: #f7768e; /* Rojo pastel */
+    color: #1a1b26;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 8px;
+}
+
+QPushButton#btnSalir:hover {
+    background-color: #ff9e64; /* Cambia a naranja al pasar el mouse */
+}</string>
+  </property>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>15</x>
+     <y>10</y>
+     <width>217</width>
+     <height>86</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QLabel" name="labelX">
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <weight>62</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>Valor X</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="editX"/>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="labelDof">
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <weight>62</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>dof</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="editDof"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>260</x>
+     <y>10</y>
+     <width>76</width>
+     <height>89</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <widget class="QPushButton" name="btnCalcular">
+      <property name="text">
+       <string>Calcular</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QPushButton" name="btnSalir">
+      <property name="font">
+       <font>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>Salir</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>370</x>
+     <y>10</y>
+     <width>176</width>
+     <height>67</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_3">
+    <item row="0" column="0">
+     <widget class="QLabel" name="labelProbabilidad">
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <weight>62</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>Probabilidad calculada (p)</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="labelPResultado">
+      <property name="font">
+       <font>
+        <family>Consolas,monospace</family>
+        <pointsize>-1</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Box</enum>
+      </property>
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
