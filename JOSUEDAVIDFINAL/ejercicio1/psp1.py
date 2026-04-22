@@ -1,6 +1,6 @@
 import math
 
-class calculadoraRegresion:
+class calculadoraRegresion(object):
     def __init__(self, datos_x, datos_y, xk_val):
         self.x = datos_x
         self.y = datos_y
